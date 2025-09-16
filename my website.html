@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <link rel="stylesheet" href="portstyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <h1>MY WEBSITE</h1>
+    <header>
+        <a href="#" class="logo">Frank</a>   
+        <div class="menu-toggle" id="menu-toggle">
+  <i class="fas fa-bars"></i>
+</div>     
+    <nav>
+     <a href="#" class="active">home</a>
+    <a href="#">about</a>
+    <a href="#">services</a>
+    <a href="#">contact</a>
+   </nav>
+    </header>
+    <section class="home">
+        <div class="home.img">
+            <img src="lamboimage.jpg" alt="lambo">
+
+        </div>
+        <div class="home-content">
+            <h1>Hi,am frank</h1>
+            <h3 class="typing-text">A web developer</span></h3>
+            <p>servicing and offering web development knowledge to the best poeple i find</p>
+        </div>
+        <div class="social-icons">
+            <a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+                 <a href="#" class="social"><i class="fab fa-tiktok"></i></a>
+                     <a href="#" class="social"><i class="fab fa-twitter"></i></a>
+                         <a href="#" class="social"><i class="fab fa-instagram"></i></a>
+                          <a href="#" class="social"><i class="fab fa-github"></i></a>
+                          
+
+        </div>
+        
+        <a href="#" class="btn">view more</a>
+
+    </section>
+    <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I'm Frank, a passionate web developer with experience in HTML, CSS, JavaScript, and building responsive websites.
+        I enjoy solving problems and creating useful web applications that make an impact.
+    </p>
+</section>
+<section class="services" id="services">
+    <h2>My Services</h2>
+    <div class="service-box">
+        <h3>Web Development</h3>
+        <p>Building responsive and optimized websites using modern tools and frameworks.</p>
+    </div>
+    <div class="service-box">
+        <h3>UI/UX Design</h3>
+        <p>Creating user-friendly and visually appealing interfaces for web apps and websites.</p>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+                  <!-- ADD FORM -->
+    <form action="#" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="_replyto" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+<a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const navbar = document.querySelector('nav');
+
+  menuToggle.addEventListener('click', () => {
+    navbar.classList.toggle('active');
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href')).scrollIntoView({
+        behavior: 'smooth'
+      });
+      navbar.classList.remove('active'); // Close menu after click
+    });
+  });
+</script>
+</body>
+</html>
+
+
+
+
+    
+
+
+    
