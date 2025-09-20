@@ -6,8 +6,8 @@
 }
 
 body {
-    background: #f4f4f4;
-    color: #333;
+    background: white;
+    color: green;
     line-height: 1.6;
 }
 header {
@@ -48,7 +48,7 @@ section.home {
     align-items: center;
     justify-content: center;
     padding: 60px 20px;
-    background: #fff;
+    background: green;
 }
 
 .home.img {
@@ -102,7 +102,7 @@ section.home {
     color: #007BFF;
 }
 
-/* Button */
+
 .btn {
     display: inline-block;
     margin-top: 30px;
